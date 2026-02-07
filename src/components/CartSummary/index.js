@@ -1,6 +1,7 @@
 // Write your code here
 import './index.css'
 import CartContext from '../../context/CartContext'
+import PaymentPopup from '../PaymentPopup'
 
 const CartSummary = () => (
   <CartContext.Consumer>
@@ -16,7 +17,7 @@ const CartSummary = () => (
             Order Total: <span>Rs {total}</span>
           </h1>
           <p>{cartList.length} Items in cart</p>
-          <button type="button">Checkout</button>
+          <PaymentPopup />
         </div>
       )
     }}
